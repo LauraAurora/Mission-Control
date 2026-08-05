@@ -141,3 +141,11 @@ Stargazing calculations use the vendored Astronomy Engine C library; its
 license is copied into the app bundle. Forecast conditions come from the
 National Weather Service API, while 2026 meteor peaks follow the International
 Meteor Organization calendar.
+
+## Need to fix
+- The refresh isn't autonomous. Happens only on a manual request (i.e. "refresh live data")
+- SpaceX logo incorrect
+- China Rocket Co.Ltd. logo needed
+- Increase opacity
+- Inspect the weather go probability. Data consistently no available from source?
+- Zorps falls asleep to quickly
