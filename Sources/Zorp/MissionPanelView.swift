@@ -368,7 +368,7 @@ struct MissionPanelView: View {
             panelShape
                 .fill(
                     Color(red: 0.045, green: 0.055, blue: 0.12)
-                        .opacity(0.48)
+                        .opacity(0.80)
                 )
 
             panelShape
