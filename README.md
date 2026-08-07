@@ -146,6 +146,5 @@ Meteor Organization calendar.
 - The refresh isn't autonomous. Happens only on a manual request (i.e. "refresh live data")
 - SpaceX logo incorrect
 - China Rocket Co.Ltd. logo needed
-- Increase opacity
 - Inspect the weather go probability. Data consistently no available from source?
 - Zorps falls asleep to quickly
